@@ -1,0 +1,103 @@
+{
+  "data": {
+    "missing_values": 0,
+    "out_of_range": {
+      "age": 0,
+      "lactation_number": 0,
+      "milk_yield": 0,
+      "lameness_score": 0
+    },
+    "stale_animals": 56,
+    "stale_limit_days": 90,
+    "drift": {
+      "milk_yield": {
+        "first_year_mean": 7911.7,
+        "last_year_mean": 7114.04,
+        "shift_in_std": -0.67,
+        "alarm": true
+      },
+      "lameness_score": {
+        "first_year_mean": 1.07,
+        "last_year_mean": 1.73,
+        "shift_in_std": 0.5,
+        "alarm": false
+      }
+    },
+    "years": [
+      2023,
+      2025
+    ]
+  },
+  "models": {
+    "laminitis": {
+      "name": "Ламинит",
+      "test_auc": 0.819,
+      "status": "надёжно"
+    },
+    "necrobacillosis": {
+      "name": "Некробактериоз",
+      "test_auc": 0.76,
+      "status": "надёжно"
+    },
+    "hoof_rot": {
+      "name": "Копытная гниль",
+      "test_auc": 0.701,
+      "status": "надёжно"
+    },
+    "mastitis": {
+      "name": "Мастит",
+      "test_auc": 0.724,
+      "status": "надёжно"
+    },
+    "endometritis": {
+      "name": "Эндометрит",
+      "test_auc": 0.711,
+      "status": "надёжно"
+    },
+    "ketosis": {
+      "name": "Кетоз",
+      "test_auc": 0.713,
+      "status": "надёжно"
+    },
+    "acidosis": {
+      "name": "Ацидоз рубца",
+      "test_auc": 0.724,
+      "status": "надёжно"
+    },
+    "hypocalcemia": {
+      "name": "Гипокальциемия",
+      "test_auc": 0.745,
+      "status": "надёжно"
+    },
+    "avitaminosis": {
+      "name": "Авитаминоз",
+      "test_auc": 0.573,
+      "status": "скрыть"
+    },
+    "bronchopneumonia": {
+      "name": "Бронхопневмония",
+      "test_auc": 0.649,
+      "status": "низкая надёжность"
+    },
+    "otitis": {
+      "name": "Отит",
+      "test_auc": 0.638,
+      "status": "низкая надёжность"
+    },
+    "paratuberculosis": {
+      "name": "Паратуберкулез",
+      "test_auc": 0.781,
+      "status": "надёжно"
+    },
+    "leukosis": {
+      "name": "Лейкоз",
+      "test_auc": 0.736,
+      "status": "надёжно"
+    }
+  },
+  "alert_load": {
+    "share_of_animals_with_any_alert": 0.87,
+    "limit": 0.3,
+    "priority_list_size": 40
+  }
+}
