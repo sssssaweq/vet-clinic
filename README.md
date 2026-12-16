@@ -410,8 +410,8 @@ vet-clinic/
 │
 ├── bd/
 │   ├── schema.sql
-│   ├── er_infological.jpg
-│   └── er_datalogical.jpg
+│   ├── er_infolog_diagram.jpg
+│   └── er_datalog.jpg
 │
 ├── docs/
 │   ├── ТЗ_шаблон_проектная_работа.docx
